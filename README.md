@@ -117,6 +117,3 @@ The frontend runs on `http://localhost:5173`.
 - Backend: `mvn test`
 - Frontend: `npm run build`
 
-## Reference
-
-The original project brief is included as [GR3_FSD_EVENTSYNC.pdf](GR3_FSD_EVENTSYNC.pdf).
